@@ -1,0 +1,8 @@
+# Documentation (not needed on live site)
+/docs/
+# Development tools
+run.bat
+# Git files
+.gitignore
+# Project documentation
+README.md

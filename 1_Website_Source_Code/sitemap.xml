@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="sitemap.xsl"?>
+<!--
+  TechHub – XML Sitemap
+  Website:  https://techhub.co.uk
+  Generated: 2026-05-01
+  Pages:    9
+  Standard: Sitemaps.org Protocol 0.9
+  Reference: https://www.sitemaps.org/protocol.html
+
+  This sitemap lists every publicly accessible page on the TechHub
+  website to assist search-engine crawlers with discovery, crawl
+  budgeting, and freshness signalling.
+
+  Priority values reflect business importance:
+    1.0  – Homepage (primary landing page)
+    0.9  – Services hub (main conversion funnel entry)
+    0.8  – Core pages (About, service detail, Training)
+    0.7  – Supporting pages (Blog, Contact)
+    0.6  – Utility pages (FAQ)
+-->
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+                       http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- ============================== -->
+  <!--  PRIMARY – Homepage            -->
+  <!-- ============================== -->
+  <url>
+    <loc>https://techhub.co.uk/</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- ============================== -->
+  <!--  CORE – Company Information    -->
+  <!-- ============================== -->
+  <url>
+    <loc>https://techhub.co.uk/about.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ============================== -->
+  <!--  SERVICES – Hub & Detail Pages -->
+  <!-- ============================== -->
+  <url>
+    <loc>https://techhub.co.uk/services.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://techhub.co.uk/web-development.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://techhub.co.uk/digital-marketing.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ============================== -->
+  <!--  TRAINING – Courses & Skills   -->
+  <!-- ============================== -->
+  <url>
+    <loc>https://techhub.co.uk/training.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ============================== -->
+  <!--  CONTENT – Blog & Resources    -->
+  <!-- ============================== -->
+  <url>
+    <loc>https://techhub.co.uk/blog.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- ============================== -->
+  <!--  SUPPORT – FAQ                 -->
+  <!-- ============================== -->
+  <url>
+    <loc>https://techhub.co.uk/faq.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- ============================== -->
+  <!--  CONVERSION – Contact / Leads  -->
+  <!-- ============================== -->
+  <url>
+    <loc>https://techhub.co.uk/contact.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>

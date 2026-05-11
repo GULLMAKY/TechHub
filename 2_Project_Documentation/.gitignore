@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (if live-server is used)
+node_modules/
+package-lock.json
+
+# Logs
+*.log
+npm-debug.log*
